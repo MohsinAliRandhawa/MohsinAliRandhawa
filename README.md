@@ -1,5 +1,7 @@
 # Hi, I'm Mohsin Ali Randhawa 👋
 
+![Mohsin Ali Randhawa, DevOps and Cloud Infrastructure](assets/profile-banner.png)
+
 **DevOps & Cloud Infrastructure Intern @ University of Narowal** · Linux · Networking · Windows Server · Aspiring DevSecOps Engineer
 
 - 🎓 BSCS student at the University of Narowal — currently in my 8th semester (expected May 2027)
